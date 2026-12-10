@@ -6,6 +6,6 @@
   "mandatory": false,
   "releaseNotes": "إصدار Alkash 26.12.10\n• حفظ تأكيدات الرفع مع طابور المزامنة في كتابة واحدة.\n• تحسين معالجة المعاملات المتأخرة والدفعات المختلطة عند اتصال التطبيق بخادم يدعم المزامنة المشفّرة.\n• تحسين تصنيف الرسائل المالية وحماية شاشة المعاملات العائمة.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://github.com/AL-King4444/releases/raw/main/Alkash.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/12e5485c620c7c90aa66bdc2cfae47b0bcdb882b/Alkash.apk",
   "fileSize": 72545503
 }
