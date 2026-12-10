@@ -1,11 +1,12 @@
 {
-  "version": "26.12.10",
-  "buildNumber": 26121001,
-  "latestVersion": "26.12.10",
+  "version": "26.12.10.2",
+  "buildNumber": 26121002,
+  "latestVersion": "26.12.10.2",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "إصدار Alkash 26.12.10\n• حفظ تأكيدات الرفع مع طابور المزامنة في كتابة واحدة.\n• تحسين معالجة المعاملات المتأخرة والدفعات المختلطة عند اتصال التطبيق بخادم يدعم المزامنة المشفّرة.\n• تحسين تصنيف الرسائل المالية وحماية شاشة المعاملات العائمة.",
+  "releaseNotes": "إصدار 26.12.10.2\n• إصلاح مزامنة المعاملات المشفرة بين الأجهزة وإعادة رفع المعاملات القديمة.\n• حفظ الرسائل الجديدة ومعالجتها في الخلفية دون إعادة قراءة صندوق الرسائل عند كل فتح.\n• حماية الحفظ المحلي وإزالة بطاقة إجمالي السيولة من الرئيسية والمحافظ والتقارير.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/12e5485c620c7c90aa66bdc2cfae47b0bcdb882b/Alkash.apk",
-  "fileSize": 72545503
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/104e581b32162f52eda5cf41c0b7aa66668224c5/Alkash.apk",
+  "fileSize": 72578331,
+  "sha256": "a487672ba14c190a0d1aa488fa6f43e0c5b59f9b181224f97333a03ab50cf21e"
 }
