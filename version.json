@@ -1,12 +1,12 @@
 {
-  "version": "26.12.10.3",
-  "buildNumber": 26121003,
-  "latestVersion": "26.12.10.3",
+  "version": "26.12.10.4",
+  "buildNumber": 26121004,
+  "latestVersion": "26.12.10.4",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "إصدار 26.12.10.3\n• فحص كامل لرسائل الهاتف مرة واحدة بعد تثبيت كل تحديث ومطابقتها مع المعاملات المحفوظة.\n• إصلاح بدء استقبال الرسائل الجديدة وتسجيل التحويلات.\n• مراجعة اختلاف الرصيد دون منع تسجيل المعاملة أو إعادة الفحص التلقائي.",
+  "releaseNotes": "إصدار 26.12.10.4\n• فحص صندوق الرسائل كاملًا عند أول فتح بعد تثبيت التطبيق أو تحديثه، مع حفظ نتيجة الفحص وعدم تكراره حتى الإصدار التالي.\n• تمرير جميع الرسائل إلى المحلّل المحلي ومطابقة المعاملات بالمخزن المشفر.\n• إعادة الفحص عند اشتباه اختلاف الرصيد ثم عرض تنبيه الاحتيال إذا ظل الاشتباه قائمًا.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/43dfcfe5c60033e4f316e529927685dd2a1b6fb7/Alkash.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/13717dd1760e8c7973bfcf2a0712bde4aa2c634e/Alkash.apk",
   "fileSize": 72578331,
-  "sha256": "861746f517269f0524e4a2c68f5f3399c0722d07f67fc9e897b3bd748d998d9a"
+  "sha256": "a511daa2792d29093245477e816836f02922b96f799a94cb811d016d55f35c5a"
 }
