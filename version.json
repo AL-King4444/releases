@@ -1,12 +1,12 @@
 {
-  "version": "26.12.10.2",
-  "buildNumber": 26121002,
-  "latestVersion": "26.12.10.2",
+  "version": "26.12.10.3",
+  "buildNumber": 26121003,
+  "latestVersion": "26.12.10.3",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "إصدار 26.12.10.2\n• إصلاح مزامنة المعاملات المشفرة بين الأجهزة وإعادة رفع المعاملات القديمة.\n• حفظ الرسائل الجديدة ومعالجتها في الخلفية دون إعادة قراءة صندوق الرسائل عند كل فتح.\n• حماية الحفظ المحلي وإزالة بطاقة إجمالي السيولة من الرئيسية والمحافظ والتقارير.",
+  "releaseNotes": "إصدار 26.12.10.3\n• فحص كامل لرسائل الهاتف مرة واحدة بعد تثبيت كل تحديث ومطابقتها مع المعاملات المحفوظة.\n• إصلاح بدء استقبال الرسائل الجديدة وتسجيل التحويلات.\n• مراجعة اختلاف الرصيد دون منع تسجيل المعاملة أو إعادة الفحص التلقائي.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/104e581b32162f52eda5cf41c0b7aa66668224c5/Alkash.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/43dfcfe5c60033e4f316e529927685dd2a1b6fb7/Alkash.apk",
   "fileSize": 72578331,
-  "sha256": "a487672ba14c190a0d1aa488fa6f43e0c5b59f9b181224f97333a03ab50cf21e"
+  "sha256": "861746f517269f0524e4a2c68f5f3399c0722d07f67fc9e897b3bd748d998d9a"
 }
