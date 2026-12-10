@@ -1,12 +1,12 @@
 {
-  "version": "26.12.10.4",
-  "buildNumber": 26121004,
-  "latestVersion": "26.12.10.4",
+  "version": "26.12.10.5",
+  "buildNumber": 26121005,
+  "latestVersion": "26.12.10.5",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "إصدار 26.12.10.4\n• فحص صندوق الرسائل كاملًا عند أول فتح بعد تثبيت التطبيق أو تحديثه، مع حفظ نتيجة الفحص وعدم تكراره حتى الإصدار التالي.\n• تمرير جميع الرسائل إلى المحلّل المحلي ومطابقة المعاملات بالمخزن المشفر.\n• إعادة الفحص عند اشتباه اختلاف الرصيد ثم عرض تنبيه الاحتيال إذا ظل الاشتباه قائمًا.",
+  "releaseNotes": "إصلاح بدء فحص الرسائل بعد منح الصلاحية واستكمال فحص الإصدار غير المكتمل، مع تحليل الرسائل تدريجيًا وحفظ المعاملات محليًا.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/13717dd1760e8c7973bfcf2a0712bde4aa2c634e/Alkash.apk",
-  "fileSize": 72578331,
-  "sha256": "a511daa2792d29093245477e816836f02922b96f799a94cb811d016d55f35c5a"
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/dd3b6c33b9913d47f32b5da72286811872008b1f/Alkash.apk",
+  "fileSize": 73090623,
+  "sha256": "4c0bab42292a8c79d74c1236c0f90a16282995a0f039de9cf4e3a7cc7337827c"
 }
