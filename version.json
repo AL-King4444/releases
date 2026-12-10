@@ -1,12 +1,12 @@
 {
-  "version": "26.12.10.5",
-  "buildNumber": 26121005,
-  "latestVersion": "26.12.10.5",
+  "version": "26.12.10.6",
+  "buildNumber": 26121006,
+  "latestVersion": "26.12.10.6",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "إصلاح بدء فحص الرسائل بعد منح الصلاحية واستكمال فحص الإصدار غير المكتمل، مع تحليل الرسائل تدريجيًا وحفظ المعاملات محليًا.",
+  "releaseNotes": "إصلاح فتح قاعدة البيانات المشفرة: عزل عمليات القراءة والكتابة عن Futures الخاصة بالتهيئة. تم التأكد على هاتف فعلي من اكتمال فحص الرسائل وظهور المعاملات واستعادتها بعد إعادة فتح التطبيق دون إعادة الفحص.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/dd3b6c33b9913d47f32b5da72286811872008b1f/Alkash.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/02f3c47fc6afb190e4dca238f391c5e24715d230/Alkash.apk",
   "fileSize": 73090623,
-  "sha256": "4c0bab42292a8c79d74c1236c0f90a16282995a0f039de9cf4e3a7cc7337827c"
+  "sha256": "888ddc7fe06f62029e74842a262d086543253bcf213251b7352bb1887e79ba51"
 }
