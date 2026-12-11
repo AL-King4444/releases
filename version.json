@@ -1,12 +1,12 @@
 {
-  "version": "26.12.11",
-  "buildNumber": 26121101,
-  "latestVersion": "26.12.11",
+  "version": "26.12.11.2",
+  "buildNumber": 26121102,
+  "latestVersion": "26.12.11.2",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "استعادة مسار التحليل الأصلي بالـIsolate والتحقق من الرصيد وفلترة الرسائل. تحميل المعاملات المحفوظة عند فتح التطبيق، مع الحفاظ على إصلاح التخزين المشفر واستقبال الرسائل بالخلفية وفحص الصندوق مرة واحدة لكل إصدار.",
+  "releaseNotes": "تمييز الخصم والاستلام عند اشتراك المحفظتين في كود عملية واحد، دون تغيير قواعد المحلل الأصلي. حفظ وقت وصول الرسالة واستخدامه لترتيب المعاملات والأرصدة. تم التأكد على الهاتف من ظهور طرفي التحويل واستمرارهما بعد إعادة الفتح.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/5c64f1a5cffcf52ae89c796b384766a5db229f7c/Alkash.apk",
-  "fileSize": 73123387,
-  "sha256": "99563986962bf0a2b4428dda078776032a2db94392f6c37da43c92a5f7a61569"
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/8572b2a18af2d5f987dcf6d5e09e7a712d59fda3/Alkash.apk",
+  "fileSize": 73123391,
+  "sha256": "7d0201d080d6352b6fd49f938e2445392079238e13478afaf8c9116067149890"
 }
