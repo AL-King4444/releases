@@ -1,12 +1,13 @@
 {
-  "version": "26.12.12.3",
-  "buildNumber": 26121203,
-  "latestVersion": "26.12.12.3",
+  "version": "26.12.13.1",
+  "buildNumber": 26121301,
+  "latestVersion": "26.12.13.1",
   "updateAvailable": true,
   "mandatory": false,
-  "releaseNotes": "مراجعة عامة لرسائل المحفظة وتسلسل الأرصدة والرسوم وهوية الشريحة قبل تنبيه الاشتباه. استرجاع المعاملات غير المسجلة دون مسح البيانات، وانتظار اكتمال الفحص ومنع التكرار والخلط بين شريحتين لنفس الشركة. حفظ التنبيهات السابقة كسجل مراجعة. حماية رصيد الجهاز المرسل من نسخة خادم أقدم. المحلل الأصلي دون تغيير، مع استمرار التخزين المشفر وإشعارات Firebase.",
+  "releaseNotes": "مزامنة مشفرة لسجل رسائل الاشتباه وحالات مراجعتها بين أجهزة الحساب دون إضافتها للرصيد أو الحدود. حفظ المراجعات ومنع إعادة فتح تنبيه قديم أو خلط محافظ مختلفة. إصلاح انتظار نتيجة أذونات الرسائل من أندرويد وعرض سبب المنع. إضافة خيار تنزيل التحديثات التجريبية لهذا التثبيت، ودعم توجيهها لأجهزة محددة. المحلل الأصلي دون تغيير.",
   "apkFilename": "Alkash.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/7daed544fe3f6d01d03ad6d82cce4e74598890cc/Alkash.apk",
-  "fileSize": 74137968,
-  "sha256": "3c4f0fa94dc968eac26efddd1814956cf16e67a181fb9039905b5820b9f3cd75"
+  "downloadUrl": "https://raw.githubusercontent.com/AL-King4444/releases/92cd7f1ae504eb7321bbad77d5ddf84fd32c42bc/Alkash.apk",
+  "fileSize": 74318192,
+  "sha256": "38af9757bb8544d0772a754d720d2a8fdacb90f843cb3c3d1ef8802d34bcff68",
+  "channel": "public"
 }
