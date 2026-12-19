@@ -1,10 +1,10 @@
 {
   "version": "26.12.13.3",
-  "buildNumber": 26121305,
+  "buildNumber": 26121306,
   "releaseNotes": "استكمال رسائل فترة انقطاع الإنترنت من تخزين الهاتف دون إعادة فحص السجل عند كل فتح، وحفظ نقطة الاستكمال بعد التسجيل المشفر. منع رسالة فاشلة من تعطيل طابور الاستقبال. تنزيل سجل الحساب كاملًا كحزمة مضغوطة عند أول مزامنة. الحفاظ على الرصيد السابق الفعلي ومراجعة فروق رسوم السحب غير المذكورة بتأكيد المستخدم. المحلل الأصلي دون تغيير.",
-  "downloadUrl": "https://ulmry2q1feo3kxvq.public.blob.vercel-storage.com/alkash-apk/a5f5fe5f-8f99-4185-995d-6d5dc703c99a/Alkash.apk",
+  "downloadUrl": "https://ulmry2q1feo3kxvq.public.blob.vercel-storage.com/alkash-apk/903ce0f0-14e0-4834-b9aa-9e81b1f5cdc0/Alkash.apk",
   "fileSize": 74351060,
-  "sha256": "66dd1b82cd613a6085ca29c383945727083da31f361f74a481f20607229faec7",
+  "sha256": "fd57fd210a2f607670b53e8ebbbde7d4a014dc3d193e8d935fcb7ec7a86fd609",
   "latestVersion": "26.12.13.3",
   "updateAvailable": true,
   "mandatory": false,
